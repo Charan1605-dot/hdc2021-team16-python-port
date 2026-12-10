@@ -1,0 +1,16 @@
+measured kernel (55, 55), equal-area disk radius 16.09
+text 0: blurred=0  disk=100  measured=100  measured_AT=100  oracle=100
+text 1: blurred=0  disk=83  measured=92  measured_AT=92  oracle=75
+text 2: blurred=0  disk=100  measured=100  measured_AT=100  oracle=100
+text 3: blurred=0  disk=83  measured=83  measured_AT=83  oracle=83
+text 4: blurred=83  disk=100  measured=100  measured_AT=100  oracle=100
+text 5: blurred=50  disk=100  measured=100  measured_AT=100  oracle=100
+text 6: blurred=0  disk=92  measured=92  measured_AT=92  oracle=92
+text 7: blurred=0  disk=100  measured=100  measured_AT=100  oracle=100
+
+mean OCR score over 8 texts:
+  blurred       16.7   (min 0, max 83)
+  disk          94.8   (min 83, max 100)
+  measured      95.8   (min 83, max 100)
+  measured_AT   95.8   (min 83, max 100)
+  oracle        93.8   (min 75, max 100)

@@ -1,0 +1,33 @@
+  iter  1: mu_r=  15.710 delta_r= 0.2848
+  iter  2: mu_r=  15.814 delta_r= 0.2737
+  iter  3: mu_r=  15.409 delta_r= 0.2561
+  iter  4: mu_r=  15.688 delta_r= 0.2410
+  iter  5: mu_r=  15.216 delta_r= 0.2294
+  iter  6: mu_r=  15.535 delta_r= 0.2169
+  iter  7: mu_r=  15.087 delta_r= 0.2036
+  iter  8: mu_r=  15.401 delta_r= 0.1923
+  iter  9: mu_r=  15.001 delta_r= 0.1823
+  iter 10: mu_r=  15.313 delta_r= 0.1743
+start 16.0: final mu=15.313 delta=0.1743  (true 18.0; sigma_est=0.0200; 34s)
+  iter  1: mu_r=  18.649 delta_r= 0.2847
+  iter  2: mu_r=  18.172 delta_r= 0.2736
+  iter  3: mu_r=  18.314 delta_r= 0.2561
+  iter  4: mu_r=  17.755 delta_r= 0.2410
+  iter  5: mu_r=  18.002 delta_r= 0.2293
+  iter  6: mu_r=  17.524 delta_r= 0.2168
+  iter  7: mu_r=  17.788 delta_r= 0.2035
+  iter  8: mu_r=  17.505 delta_r= 0.1922
+  iter  9: mu_r=  17.685 delta_r= 0.1822
+  iter 10: mu_r=  17.547 delta_r= 0.1742
+start 19.0: final mu=17.547 delta=0.1742  (true 18.0; sigma_est=0.0200; 36s)
+  iter  1: mu_r=  19.590 delta_r= 0.2847
+  iter  2: mu_r=  18.511 delta_r= 0.2736
+  iter  3: mu_r=  18.865 delta_r= 0.2561
+  iter  4: mu_r=  17.905 delta_r= 0.2410
+  iter  5: mu_r=  18.417 delta_r= 0.2293
+  iter  6: mu_r=  17.566 delta_r= 0.2168
+  iter  7: mu_r=  18.063 delta_r= 0.2035
+  iter  8: mu_r=  17.457 delta_r= 0.1922
+  iter  9: mu_r=  17.813 delta_r= 0.1822
+  iter 10: mu_r=  17.524 delta_r= 0.1742
+start 20.0: final mu=17.524 delta=0.1742  (true 18.0; sigma_est=0.0200; 36s)
